@@ -374,6 +374,7 @@ head teacher | Schulleiter/-in | | The head teacher is in the hall. | Die Schull
 playground | Schulhof | | Let's play in the playground. | Lass uns auf dem Schulhof spielen. | | 182
 board | Tafel | | Look at the board, please. | Schaut bitte an die Tafel. | | 182
 art room | Kunstraum | | We draw pictures in the art room. | Im Kunstraum malen wir Bilder. | | 182
+assembly hall | Aula; Versammlungshalle | | All the students are in the assembly hall. | Alle Schüler sind in der Aula. | | 182
 
 ## Unit 1::Story & Check-out | Unit 1 · Story & Check-out | story
 problem | Problem; Schwierigkeit | | Sherlock at school? That's a problem for Mrs Wilson. | Sherlock in der Schule? Das ist ein Problem für Frau Wilson. | | 183
